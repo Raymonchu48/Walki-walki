@@ -1,0 +1,5 @@
+{
+  "name": "VoxLink Walkie-Talkie",
+  "description": "A real-time push-to-talk communication app for teams.",
+  "requestFramePermissions": ["microphone"]
+}
